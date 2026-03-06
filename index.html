@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>Spirit AI App - Your Ultimate Intelligent AI Companion</title>
+    <meta name="title" content="Spirit AI App - Your Ultimate Intelligent AI Companion">
+    <meta name="description" content="Download Spirit AI, the ultimate intelligent AI companion app. Boost your productivity, learn faster, and unlock creativity with smart AI chat, image generation, and real-time search.">
+    <meta name="keywords" content="Spirit AI, Spirit AI app, AI chatbot, artificial intelligence, Spirit AI android, smart AI companion, download Spirit AI, Spirit AI official">
+    
+    <!-- Developer Meta Tags -->
+    <meta name="author" content="Varshan Sabbani">
+    <meta name="creator" content="Varshan Sabbani">
+    <meta name="developer" content="Varshan Sabbani">
+    
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="https://i.ibb.co/Kz7tqy9q/logo.jpg">
+    <link rel="apple-touch-icon" href="https://i.ibb.co/Kz7tqy9q/logo.jpg">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://play.google.com/store/apps/details?id=co.median.android.krrnoae">
+    <meta property="og:title" content="Spirit AI App - Your Ultimate Intelligent AI Companion">
+    <meta property="og:description" content="Download Spirit AI, the ultimate intelligent AI companion app. Boost your productivity, learn faster, and unlock creativity.">
+    <meta property="og:image" content="https://i.ibb.co/Kz7tqy9q/logo.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://play.google.com/store/apps/details?id=co.median.android.krrnoae">
+    <meta property="twitter:title" content="Spirit AI App - Your Ultimate Intelligent AI Companion">
+    <meta property="twitter:description" content="Download Spirit AI, the ultimate intelligent AI companion app. Boost your productivity, learn faster, and unlock creativity.">
+    <meta property="twitter:image" content="https://i.ibb.co/Kz7tqy9q/logo.jpg">
+
+    <!-- Schema.org Markup for Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Spirit AI",
+      "operatingSystem": "Android",
+      "applicationCategory": "ProductivityApplication",
+      "description": "Spirit AI is your ultimate intelligent AI companion. Boost productivity, learn faster, and unlock creativity with advanced artificial intelligence.",
+      "image": "https://i.ibb.co/Kz7tqy9q/logo.jpg",
+      "url": "https://play.google.com/store/apps/details?id=co.median.android.krrnoae",
+      "author": {
+        "@type": "Person",
+        "name": "Varshan Sabbani"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <style>
+        /* CSS Variables - Pure Dark Theme matching the logo */
+        :root {
+            --bg-color: #000000;
+            --text-main: #ffffff;
+            --text-muted: #888899;
+            --primary: #ffffff;
+            --secondary: #555555;
+            --gradient: linear-gradient(135deg, #ffffff, #666666);
+            --glass-bg: rgba(255, 255, 255, 0.04);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --glass-blur: blur(16px);
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+            cursor: none; /* Custom cursor */
+        }
+
+        /* Prevent Horizontal Scroll Globally */
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            overflow-x: hidden;
+            line-height: 1.6;
+            width: 100%;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-color);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--secondary);
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary);
+        }
+
+        /* Typography Highlights */
+        .text-gradient {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        /* Background Effects */
+        .bg-glow-1, .bg-glow-2 {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(150px);
+            z-index: -1;
+            opacity: 0.2;
+            animation: floatGlow 10s infinite alternate ease-in-out;
+        }
+        .bg-glow-1 {
+            top: -10%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: var(--secondary);
+        }
+        .bg-glow-2 {
+            bottom: 20%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: var(--primary);
+            animation-delay: -5s;
+        }
+
+        @keyframes floatGlow {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(50px, 50px) scale(1.2); }
+        }
+
+        /* Particle Canvas */
+        #particles-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            pointer-events: none;
+        }
+
+        /* Custom Cursor */
+        .cursor-dot, .cursor-outline {
+            position: fixed;
+            top: 0;
+            left: 0;
+            transform: translate(-50%, -50%);
+            border-radius: 50%;
+            z-index: 9999;
+            pointer-events: none;
+        }
+        .cursor-dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--primary);
+            box-shadow: 0 0 10px var(--primary);
+        }
+        .cursor-outline {
+            width: 40px;
+            height: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            transition: width 0.2s, height 0.2s, background-color 0.2s;
+        }
+
+        /* Loader */
+        #loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--bg-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 10000;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+        .spinner {
+            width: 60px;
+            height: 60px;
+            border: 4px solid var(--glass-border);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            border-bottom: 1px solid var(--glass-border);
+            z-index: 100;
+            transition: padding 0.3s ease;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text-main);
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+        .logo-img {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            object-fit: cover;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+        .nav-links a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient);
+            transition: width 0.3s ease;
+        }
+        .nav-links a:hover { color: var(--primary); }
+        .nav-links a:hover::after { width: 100%; }
+        
+        /* Buttons */
+        .btn {
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            border: none;
+            z-index: 1;
+            text-align: center;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: #000;
+            box-shadow: 0 10px 20px rgba(255, 255, 255, 0.15);
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            background: #e0e0e0;
+            box-shadow: 0 15px 25px rgba(255, 255, 255, 0.25);
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--text-main);
+            border: 1px solid var(--primary);
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.05) inset;
+        }
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-3px);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.15) inset;
+        }
+
+        /* Layout Utility */
+        section, .page-content-wrapper {
+            padding: 100px 5%;
+            position: relative;
+        }
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+        .section-header p {
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        /* SPA Pages Visibility */
+        .page-view {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        .page-view.active {
+            display: block;
+            opacity: 1;
+        }
+
+        /* Scroll Animation Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- Hero Section --- */
+        #hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 100px;
+            padding-bottom: 50px;
+        }
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            width: 100%;
+        }
+        .hero-text h1 {
+            font-size: 4.5rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+        .typing-container {
+            font-size: 1.8rem;
+            font-weight: 500;
+            color: var(--primary);
+            margin-bottom: 20px;
+            min-height: 40px;
+        }
+        .typing-cursor {
+            display: inline-block;
+            width: 3px;
+            height: 1.2em;
+            background-color: var(--primary);
+            vertical-align: middle;
+            animation: blink 0.8s infinite;
+        }
+        @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+        
+        .hero-text p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            max-width: 500px;
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* 3D Hero Image */
+        .hero-visual {
+            perspective: 1000px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+        .tilt-box {
+            width: 400px;
+            height: 400px;
+            max-width: 100%;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 30px;
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.8), inset 0 0 0 1px rgba(255,255,255,0.05);
+            position: relative;
+            transform-style: preserve-3d;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: transform 0.1s ease-out;
+        }
+        .tilt-inner {
+            transform: translateZ(60px);
+            text-align: center;
+        }
+        .tilt-inner i {
+            font-size: 120px;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.2));
+            animation: float 4s ease-in-out infinite;
+        }
+        .orbit {
+            position: absolute;
+            width: 120%;
+            height: 120%;
+            border: 1px dashed rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            animation: rotateOrbit 20s linear infinite;
+            transform-style: preserve-3d;
+        }
+        .orbit-item {
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            background: #000;
+            border: 1px solid var(--primary);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+        }
+        .orbit-item:nth-child(1) { top: -20px; left: 50%; transform: translateX(-50%); }
+        .orbit-item:nth-child(2) { bottom: -20px; left: 50%; transform: translateX(-50%); }
+        .orbit-item:nth-child(3) { left: -20px; top: 50%; transform: translateY(-50%); }
+        .orbit-item i { font-size: 20px; color: var(--primary); }
+        
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+        @keyframes rotateOrbit { 100% { transform: rotate(360deg); } }
+
+        /* --- Glass Box Utility --- */
+        .glass-box {
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            border-radius: 30px;
+            padding: 60px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+        }
+
+        /* --- About Section (Home) --- */
+        .about-glass {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+        .about-glass::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%; width: 200%; height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.03) 0%, transparent 70%);
+            z-index: -1;
+        }
+        .about-text { flex: 1; }
+        .about-text h3 { font-size: 2rem; margin-bottom: 20px; line-height: 1.2; }
+        .about-text p { color: var(--text-muted); margin-bottom: 20px; }
+        .about-stats { display: flex; gap: 30px; margin-top: 30px; flex-wrap: wrap; }
+        .stat-item h4 { font-size: 2rem; color: var(--primary); }
+        .stat-item p { font-size: 0.9rem; color: var(--text-muted); margin: 0; }
+
+        /* --- Features Section --- */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .feature-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            padding: 40px 30px;
+            border-radius: 20px;
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 2px;
+            background: var(--gradient);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6), 0 0 20px rgba(255, 255, 255, 0.05);
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+        .feature-card:hover::before { transform: scaleX(1); }
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 30px;
+            color: var(--primary);
+            transition: transform 0.4s ease, background 0.4s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .feature-card:hover .feature-icon {
+            transform: scale(1.1) rotate(5deg);
+            background: rgba(255, 255, 255, 0.15);
+            color: #fff;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+        }
+        .feature-card h3 { font-size: 1.3rem; margin-bottom: 10px; }
+        .feature-card p { color: var(--text-muted); font-size: 0.95rem; }
+
+        /* --- How It Works --- */
+        .steps-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .steps-container::after {
+            content: '';
+            position: absolute;
+            top: 50%; left: 10%; width: 80%; height: 2px;
+            background: rgba(255,255,255,0.1);
+            z-index: 0;
+        }
+        .step {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            width: 250px;
+            max-width: 100%;
+        }
+        .step-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: var(--bg-color);
+            border: 2px solid var(--secondary);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 35px;
+            color: var(--text-main);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+            position: relative;
+            transition: all 0.4s ease;
+        }
+        .step:hover .step-icon {
+            background: #ffffff;
+            color: #000;
+            border-color: transparent;
+            transform: scale(1.1);
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
+        }
+        .step h4 { font-size: 1.2rem; margin-bottom: 10px; }
+        .step p { color: var(--text-muted); font-size: 0.9rem; }
+
+        /* --- Download Section --- */
+        #download { margin-top: 50px; }
+        .download-box {
+            background: linear-gradient(135deg, rgba(10,10,10,0.8), rgba(20,20,20,0.9)), url('data:image/svg+xml;utf8,<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="1" fill="rgba(255,255,255,0.05)"/></svg>');
+            border: 1px solid var(--glass-border);
+            border-radius: 30px;
+            padding: 80px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.8);
+            position: relative;
+            overflow: hidden;
+            flex-wrap: wrap;
+        }
+        .download-text { max-width: 400px; width: 100%; }
+        .download-text h2 { font-size: 2.5rem; margin-bottom: 20px; line-height: 1.2; }
+        .download-text p { color: var(--text-muted); margin-bottom: 30px; font-size: 1.1rem; }
+        .play-store-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            background: #111;
+            color: #fff;
+            padding: 12px 25px;
+            border-radius: 10px;
+            text-decoration: none;
+            border: 1px solid #333;
+            transition: all 0.3s ease;
+            width: 100%;
+            max-width: 280px;
+        }
+        .play-store-btn:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+        .play-store-btn i { font-size: 30px; }
+        .play-store-text small { display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px; color: #ccc; text-align: left; }
+        .play-store-text strong { display: block; font-size: 1.2rem; font-weight: 500; text-align: left;}
+        
+        /* App Mockup */
+        .mockup-container {
+            position: relative;
+            width: 250px;
+            height: 500px;
+            max-width: 100%;
+            background: #050505;
+            border-radius: 40px;
+            border: 8px solid #222;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.9), 0 0 30px rgba(255,255,255,0.1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            animation: float 5s ease-in-out infinite;
+        }
+        .mockup-container::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 50%; transform: translateX(-50%);
+            width: 100px; height: 20px;
+            background: #222;
+            border-bottom-left-radius: 15px;
+            border-bottom-right-radius: 15px;
+            z-index: 10;
+        }
+        .mockup-screen {
+            flex: 1;
+            background: linear-gradient(180deg, #111, #000);
+            padding: 40px 15px 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            overflow-x: hidden;
+        }
+        .mock-chat {
+            background: var(--glass-bg);
+            padding: 10px;
+            border-radius: 10px;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            width: 80%;
+            border: 1px solid rgba(255,255,255,0.05);
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+        .mock-chat.ai {
+            align-self: flex-end;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #fff;
+        }
+
+        /* --- Internal Pages Typography --- */
+        .page-header {
+            text-align: center;
+            padding: 150px 5% 50px;
+            border-bottom: 1px solid var(--glass-border);
+            margin-bottom: 50px;
+        }
+        .page-header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        .content-block {
+            margin-bottom: 40px;
+        }
+        .content-block h2 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+            line-height: 1.3;
+        }
+        .content-block p {
+            color: var(--text-muted);
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+        .content-block ul {
+            list-style-position: inside;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .content-block li {
+            margin-bottom: 10px;
+        }
+        
+        /* Careers specific */
+        .job-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: transform 0.3s;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .job-card:hover {
+            transform: translateX(10px);
+            border-color: var(--primary);
+        }
+        .job-info h3 { font-size: 1.4rem; margin-bottom: 5px; }
+        .job-info p { color: var(--text-muted); font-size: 0.9rem; margin: 0; }
+
+        /* --- Footer --- */
+        footer {
+            background: #050505;
+            padding: 60px 5% 20px;
+            border-top: 1px solid var(--glass-border);
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        .footer-col h4 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .footer-col p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+        .footer-links {
+            list-style: none;
+        }
+        .footer-links li { margin-bottom: 10px; }
+        .footer-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.9rem;
+            display: inline-block;
+        }
+        .footer-links a:hover { color: var(--primary); }
+        .social-icons { display: flex; gap: 15px; flex-wrap: wrap; }
+        .social-icons a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--glass-bg);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+            border: 1px solid var(--glass-border);
+        }
+        .social-icons a:hover {
+            background: var(--primary);
+            color: #000;
+            transform: translateY(-3px);
+            border-color: transparent;
+        }
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid var(--glass-border);
+            color: var(--text-muted);
+            font-size: 0.8rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero-text h1 { font-size: 3.5rem; }
+            .hero-content { grid-template-columns: 1fr; text-align: center; }
+            .hero-text p { margin: 0 auto 30px; }
+            .hero-buttons { justify-content: center; }
+            .hero-visual { margin-top: 20px; }
+            .about-glass { flex-direction: column; text-align: center; padding: 40px 30px; }
+            .about-stats { justify-content: center; }
+            .steps-container { flex-direction: column; gap: 40px; }
+            .steps-container::after { 
+                width: 2px; height: 80%; top: 10%; left: 50%; transform: translateX(-50%);
+            }
+            .download-box { flex-direction: column; text-align: center; gap: 40px; padding: 50px 30px; }
+            .play-store-btn { margin: 0 auto; }
+            .job-card { flex-direction: column; align-items: flex-start; }
+            .job-card .btn { width: 100%; text-align: center; }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .tilt-box { width: 320px; height: 320px; }
+            .section-header h2 { font-size: 2.2rem; }
+            .page-header h1 { font-size: 2.8rem; }
+            section, .page-content-wrapper { padding: 80px 5%; }
+            .glass-box { padding: 40px 25px; }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-text h1 { font-size: 2.5rem; }
+            .typing-container { font-size: 1.2rem; min-height: 60px; }
+            .hero-buttons { flex-direction: column; width: 100%; gap: 15px; }
+            .hero-buttons .btn { width: 100%; }
+            
+            /* Reduced tilt-box so orbit completely fits inside 320px screens */
+            .tilt-box { width: 100%; max-width: 240px; height: 240px; margin: 0 auto;}
+            .tilt-inner i { font-size: 80px; }
+            
+            nav { padding: 15px 5%; }
+            .logo { font-size: 1.4rem; }
+            .logo-img { width: 28px; height: 28px; }
+            nav .btn-primary { padding: 10px 16px; font-size: 0.9rem; }
+            
+            section, .page-content-wrapper { padding: 60px 5%; }
+            .section-header h2 { font-size: 1.8rem; }
+            .page-header h1 { font-size: 2.2rem; }
+            
+            .about-stats { flex-direction: column; gap: 20px; }
+            .download-text h2 { font-size: 2rem; }
+            
+            .mockup-container { width: 220px; height: 450px; }
+            .mock-chat { font-size: 0.75rem; width: 90%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Background Elements -->
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#home" class="logo">
+            <img src="https://i.ibb.co/Kz7tqy9q/logo.jpg" alt="Spirit AI Official Logo" class="logo-img">
+            Spirit<span class="text-gradient">AI</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Features</a></li>
+            <li><a href="#about-us">About Us</a></li>
+            <li><a href="#careers">Careers</a></li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=co.median.android.krrnoae" target="_blank" rel="noopener" class="btn btn-primary">Download App</a>
+    </nav>
+
+    <!-- ==========================================
+         PAGE VIEW: HOME
+         ========================================== -->
+    <div id="page-home" class="page-view active">
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="container hero-content">
+                <div class="hero-text reveal">
+                    <h1>Next-Gen <span class="text-gradient">Spirit AI</span><br>For Modern Innovators</h1>
+                    <div class="typing-container">
+                        <span id="typing-text"></span><span class="typing-cursor"></span>
+                    </div>
+                    <p>Unlock endless possibilities. Spirit AI helps you write, code, learn, and create faster with human-like understanding and creativity in a pure, distraction-free interface.</p>
+                    <div class="hero-buttons">
+                        <a href="https://play.google.com/store/apps/details?id=co.median.android.krrnoae" target="_blank" rel="noopener" class="btn btn-primary">Download Spirit AI App <i class="ph ph-download-simple"></i></a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual reveal">
+                    <div class="tilt-box" id="tilt-box">
+                        <div class="orbit">
+                            <div class="orbit-item"><i class="ph ph-code"></i></div>
+                            <div class="orbit-item"><i class="ph ph-image"></i></div>
+                            <div class="orbit-item"><i class="ph ph-translate"></i></div>
+                        </div>
+                        <div class="tilt-inner">
+                            <i class="ph-fill ph-cpu"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Home Section -->
+        <section id="about">
+            <div class="container reveal">
+                <div class="glass-box about-glass">
+                    <div class="about-text">
+                        <h3>Redefining Human-AI <span class="text-gradient">Interaction</span></h3>
+                        <p>Spirit AI isn't just a chatbot; it's a productivity powerhouse. Built on advanced neural architectures, it understands context, nuances, and complex logic seamlessly.</p>
+                        <p>Whether you're debugging intricate code, brainstorming creative marketing campaigns, or learning a new language, Spirit AI adapts to your workflow securely and privately.</p>
+                        
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <h4>99%</h4>
+                                <p>Uptime</p>
+                            </div>
+                            <div class="stat-item">
+                                <h4>0.2s</h4>
+                                <p>Response Time</p>
+                            </div>
+                            <div class="stat-item">
+                                <h4>256-bit</h4>
+                                <p>Encryption</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="flex: 0.8; text-align: center;">
+                        <i class="ph-duotone ph-brain text-gradient" style="font-size: 150px; opacity: 0.8; animation: float 6s infinite;"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Powerful <span class="text-gradient">Capabilities</span></h2>
+                    <p>Everything you need to supercharge your daily tasks, neatly packed into one intuitive intelligence platform.</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card reveal">
+                        <div class="feature-icon"><i class="ph ph-image-square"></i></div>
+                        <h3>AI Image Generation</h3>
+                        <p>Describe your vision and watch Spirit AI instantly craft high-resolution, stunning visuals tailored to your prompt.</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <div class="feature-icon"><i class="ph ph-globe-hemisphere-west"></i></div>
+                        <h3>Multi-Language</h3>
+                        <p>Communicate globally. Spirit AI understands and translates over 50 languages with native-level fluency.</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <div class="feature-icon"><i class="ph ph-magnifying-glass"></i></div>
+                        <h3>Real-Time Web Search</h3>
+                        <p>Get up-to-date answers. Spirit browses the live internet to pull factual, cited data in milliseconds.</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <div class="feature-icon"><i class="ph ph-chats-circle"></i></div>
+                        <h3>Smart Conversations</h3>
+                        <p>Enjoy continuous context. The AI remembers your previous prompts to create natural, flowing discussions.</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <div class="feature-icon"><i class="ph ph-file-text"></i></div>
+                        <h3>Doc Understanding</h3>
+                        <p>Upload PDFs, Word docs, or spreadsheets. Spirit AI will summarize, extract data, and answer questions about them.</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <div class="feature-icon"><i class="ph ph-shield-check"></i></div>
+                        <h3>Secure & Private</h3>
+                        <p>Your data remains yours. Enterprise-grade encryption ensures your prompts and files are never used to train public models.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>How It <span class="text-gradient">Works</span></h2>
+                    <p>Experience seamless intelligence in three simple steps.</p>
+                </div>
+
+                <div class="steps-container reveal">
+                    <div class="step">
+                        <div class="step-icon"><i class="ph ph-chat-teardrop-text"></i></div>
+                        <h4>1. Ask Anything</h4>
+                        <p>Type your question, upload a file, or describe an image you want to generate.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon"><i class="ph ph-lightning"></i></div>
+                        <h4>2. Spirit Thinks</h4>
+                        <p>Our advanced neural net processes context and accesses real-time data if needed.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon"><i class="ph ph-sparkle"></i></div>
+                        <h4>3. Instant Response</h4>
+                        <p>Get accurate, creative, and highly detailed answers in less than a second.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- App Download Section -->
+        <section id="download">
+            <div class="container reveal">
+                <div class="download-box">
+                    <div class="download-text">
+                        <h2>Take Spirit AI <span class="text-gradient">Anywhere</span></h2>
+                        <p>Get the official mobile app. Sync your conversations across devices, use voice commands, and access intelligence on the go.</p>
+                        
+                        <a href="https://play.google.com/store/apps/details?id=co.median.android.krrnoae" target="_blank" rel="noopener" class="play-store-btn">
+                            <i class="ph-fill ph-google-play-logo" style="background: linear-gradient(to right, #fff, #aaa); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                            <div class="play-store-text">
+                                <small>Get it on</small>
+                                <strong>Google Play</strong>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="mockup-container">
+                        <div class="mockup-screen">
+                            <div class="mock-chat">Hello! How can I help you today?</div>
+                            <div class="mock-chat ai">Write a python script for a simple server.</div>
+                            <div class="mock-chat" style="font-family: monospace; background: #111; border: 1px solid #333;">
+                                import http.server<br>
+                                import socketserver<br>
+                                PORT = 8000
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==========================================
+         PAGE VIEW: ABOUT US
+         ========================================== -->
+    <div id="page-about-us" class="page-view">
+        <div class="page-header">
+            <div class="container">
+                <h1>About <span class="text-gradient">Spirit AI</span></h1>
+                <p>Empowering humanity through accessible and ethical Artificial Intelligence.</p>
+            </div>
+        </div>
+        <div class="container page-content-wrapper">
+            <div class="glass-box">
+                <div class="content-block">
+                    <h2>Our Mission</h2>
+                    <p>At Spirit AI, our mission is to build digital companions that augment human potential rather than replace it. We believe that state-of-the-art neural architecture should be accessible to everyone, from enterprise developers to creative artists, fostering an environment where innovation thrives.</p>
+                </div>
+                <div class="content-block">
+                    <h2>The Genesis</h2>
+                    <p>Founded in 2024, Spirit AI began as a research project focused on zero-shot learning and natural language understanding. Recognizing the fragmentation in AI tools, we sought to consolidate text generation, image rendering, and document analysis into a single, cohesive, monochrome-themed powerhouse—thus, the infinite dragon was born.</p>
+                </div>
+                <div class="content-block">
+                    <h2>Our Core Values</h2>
+                    <ul>
+                        <li><strong>Privacy First:</strong> Your data is encrypted and never used to train public models.</li>
+                        <li><strong>Uncompromised Performance:</strong> We optimize for milliseconds, ensuring thoughts flow without friction.</li>
+                        <li><strong>Ethical AI:</strong> Built with robust safety guardrails to prevent harmful outputs and bias.</li>
+                        <li><strong>Continuous Evolution:</strong> Like an infinite loop, our learning models are constantly refined.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         PAGE VIEW: CAREERS
+         ========================================== -->
+    <div id="page-careers" class="page-view">
+        <div class="page-header">
+            <div class="container">
+                <h1>Join the <span class="text-gradient">Team</span></h1>
+                <p>Help us shape the future of human-AI collaboration.</p>
+            </div>
+        </div>
+        <div class="container page-content-wrapper">
+            <div class="content-block" style="text-align:center; margin-bottom: 60px;">
+                <h2>Why Work With Us?</h2>
+                <p style="max-width: 800px; margin: 0 auto;">We offer competitive equity, remote-first flexibility, endless computing resources, and the chance to work alongside some of the brightest minds in machine learning.</p>
+            </div>
+            
+            <h2 style="margin-bottom: 30px;">Open Positions</h2>
+            
+            <div class="job-card">
+                <div class="job-info">
+                    <h3>Senior Machine Learning Engineer</h3>
+                    <p>Remote / Full-Time · Language Models & Inference Optimization</p>
+                </div>
+                <a href="#" class="btn btn-outline">Apply Now</a>
+            </div>
+            
+            <div class="job-card">
+                <div class="job-info">
+                    <h3>Frontend UX/UI Developer</h3>
+                    <p>Remote / Full-Time · React, WebGL, Creative Coding</p>
+                </div>
+                <a href="#" class="btn btn-outline">Apply Now</a>
+            </div>
+            
+            <div class="job-card">
+                <div class="job-info">
+                    <h3>AI Ethics & Safety Researcher</h3>
+                    <p>New York (Hybrid) / Full-Time · Policy, Bias Mitigation</p>
+                </div>
+                <a href="#" class="btn btn-outline">Apply Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         PAGE VIEW: PRIVACY POLICY
+         ========================================== -->
+    <div id="page-privacy" class="page-view">
+        <div class="page-header">
+            <div class="container">
+                <h1>Privacy <span class="text-gradient">Policy</span></h1>
+                <p>Last Updated: October 2024</p>
+            </div>
+        </div>
+        <div class="container page-content-wrapper">
+            <div class="glass-box">
+                <div class="content-block">
+                    <h2>1. Data Collection</h2>
+                    <p>We collect information you provide directly to us when you create an account, use our services, or communicate with us. This includes your name, email, and the prompts/files you upload to Spirit AI. We also collect automated telemetry data to ensure service uptime.</p>
+                </div>
+                <div class="content-block">
+                    <h2>2. How We Use Your Data</h2>
+                    <p>Your inputs are processed strictly to return the requested AI generation. We do <strong>not</strong> use your personal chat history or uploaded documents to train our core foundational models unless you explicitly opt-in to our telemetry improvement program.</p>
+                </div>
+                <div class="content-block">
+                    <h2>3. Data Security</h2>
+                    <p>All data transmitted to and from Spirit AI is encrypted using TLS 1.3. Data at rest is encrypted using AES-256. Access to production servers is strictly limited to authorized personnel via zero-trust architecture.</p>
+                </div>
+                <div class="content-block">
+                    <h2>4. Your Rights</h2>
+                    <p>You have the right to request access to, correction of, or deletion of your personal data at any time. You can clear your conversation history directly from your account settings, which permanently purges the data from our active databases.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         PAGE VIEW: TERMS OF SERVICE
+         ========================================== -->
+    <div id="page-terms" class="page-view">
+        <div class="page-header">
+            <div class="container">
+                <h1>Terms of <span class="text-gradient">Service</span></h1>
+                <p>Please read these terms carefully before using Spirit AI.</p>
+            </div>
+        </div>
+        <div class="container page-content-wrapper">
+            <div class="glass-box">
+                <div class="content-block">
+                    <h2>1. Acceptance of Terms</h2>
+                    <p>By accessing or using the Spirit AI platform, website, and mobile applications, you agree to be bound by these Terms. If you disagree with any part of the terms, you do not have permission to access the Service.</p>
+                </div>
+                <div class="content-block">
+                    <h2>2. Acceptable Use Policy</h2>
+                    <p>You agree not to use the Service to generate illegal content, hate speech, explicit material, or code designed to compromise cybersecurity. Violation of this policy will result in immediate termination of your account.</p>
+                </div>
+                <div class="content-block">
+                    <h2>3. Intellectual Property</h2>
+                    <p>You retain all ownership rights to the input you provide to the Service. Subject to these terms, you also own the output generated and returned by the Service based on your input.</p>
+                </div>
+                <div class="content-block">
+                    <h2>4. Limitation of Liability</h2>
+                    <p>Spirit AI is provided "AS IS" and "AS AVAILABLE". We do not guarantee the absolute accuracy of AI-generated responses. You are responsible for reviewing and verifying the output before relying upon it for critical business or personal decisions.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="#home" class="logo" style="margin-bottom: 20px;">
+                        <img src="https://i.ibb.co/Kz7tqy9q/logo.jpg" alt="Spirit AI Official Logo" class="logo-img">
+                        Spirit<span class="text-gradient">AI</span>
+                    </a>
+                    <p>Empowering humanity with accessible, secure, and advanced artificial intelligence tools. Built with vision by Varshan Sabbani.</p>
+                    <div class="social-icons" style="margin-top: 20px;">
+                        <a href="#"><i class="ph ph-twitter-logo"></i></a>
+                        <a href="#"><i class="ph ph-discord-logo"></i></a>
+                        <a href="#"><i class="ph ph-github-logo"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <ul class="footer-links">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="https://play.google.com/store/apps/details?id=co.median.android.krrnoae" target="_blank" rel="noopener">Download App</a></li>
+                        <li><a href="#home">Home</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about-us">About Us</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>Have questions? Reach out to our support team.</p>
+                    <p><i class="ph ph-envelope-simple"></i> support@spiritai.com</p>
+                    <p><i class="ph ph-map-pin"></i> 123 Innovation Drive, Tech City</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                &copy; 2026 Spirit AI Inc. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // --- 1. Loader ---
+        window.addEventListener('load', () => {
+            const loader = document.getElementById('loader');
+            loader.style.opacity = '0';
+            setTimeout(() => {
+                loader.style.visibility = 'hidden';
+            }, 500);
+        });
+
+        // --- 2. Custom Cursor ---
+        const cursorDot = document.getElementById('cursor-dot');
+        const cursorOutline = document.getElementById('cursor-outline');
+        
+        // Check if device is touch screen
+        const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+        
+        if (!isTouchDevice) {
+            window.addEventListener('mousemove', (e) => {
+                const posX = e.clientX;
+                const posY = e.clientY;
+
+                cursorDot.style.left = `${posX}px`;
+                cursorDot.style.top = `${posY}px`;
+
+                // Add slight delay to outline for smooth effect
+                cursorOutline.animate({
+                    left: `${posX}px`,
+                    top: `${posY}px`
+                }, { duration: 500, fill: "forwards" });
+            });
+
+            // Hover effects on buttons/links
+            document.querySelectorAll('a, button, .feature-card, .play-store-btn, .job-card').forEach(el => {
+                el.addEventListener('mouseenter', () => {
+                    cursorOutline.style.width = '60px';
+                    cursorOutline.style.height = '60px';
+                    cursorOutline.style.backgroundColor = 'rgba(255, 255, 255, 0.1)';
+                });
+                el.addEventListener('mouseleave', () => {
+                    cursorOutline.style.width = '40px';
+                    cursorOutline.style.height = '40px';
+                    cursorOutline.style.backgroundColor = 'transparent';
+                });
+            });
+        } else {
+            cursorDot.style.display = 'none';
+            cursorOutline.style.display = 'none';
+        }
+
+        // --- 3. Typing Effect ---
+        const typingText = document.getElementById('typing-text');
+        const phrases = ["Your Intelligent AI Companion", "Your Coding Assistant", "Your Creative Partner", "Your 24/7 Problem Solver"];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function type() {
+            if(!typingText) return;
+            const currentPhrase = phrases[phraseIndex];
+            
+            if (isDeleting) {
+                typingText.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typingText.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = isDeleting ? 50 : 100;
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                typeSpeed = 2000; // Pause at end of phrase
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                typeSpeed = 500; // Pause before new phrase
+            }
+
+            setTimeout(type, typeSpeed);
+        }
+        
+        setTimeout(type, 1000);
+
+        // --- 4. 3D Tilt Effect on Hero ---
+        const tiltBox = document.getElementById('tilt-box');
+        const heroSection = document.getElementById('hero');
+
+        if (!isTouchDevice && tiltBox && heroSection) {
+            heroSection.addEventListener('mousemove', (e) => {
+                const rect = tiltBox.getBoundingClientRect();
+                const centerX = rect.left + rect.width / 2;
+                const centerY = rect.top + rect.height / 2;
+                
+                const mouseX = e.clientX - centerX;
+                const mouseY = e.clientY - centerY;
+                
+                const rotateX = (mouseY / (rect.height / 2)) * -15;
+                const rotateY = (mouseX / (rect.width / 2)) * 15;
+
+                tiltBox.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+            });
+
+            heroSection.addEventListener('mouseleave', () => {
+                tiltBox.style.transform = `rotateX(0deg) rotateY(0deg)`;
+                tiltBox.style.transition = 'transform 0.5s ease';
+            });
+            
+            heroSection.addEventListener('mouseenter', () => {
+                tiltBox.style.transition = 'none';
+            });
+        }
+
+        // --- 5. Scroll Reveal Animations ---
+        const revealOptions = {
+            threshold: 0.15,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const revealOnScroll = new IntersectionObserver(function(entries, observer) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('active');
+                observer.unobserve(entry.target); 
+            });
+        }, revealOptions);
+
+        function triggerReveals() {
+            const revealElements = document.querySelectorAll('.page-view.active .reveal');
+            revealElements.forEach(el => revealOnScroll.observe(el));
+        }
+
+        // --- 6. Particles Background (Monochrome Theme) ---
+        const canvas = document.getElementById('particles-canvas');
+        const ctx = canvas.getContext('2d');
+        
+        // Use clientWidth to explicitly exclude any potential scrollbar widths
+        canvas.width = document.documentElement.clientWidth;
+        canvas.height = document.documentElement.clientHeight;
+
+        let particlesArray = [];
+        const numberOfParticles = Math.min(window.innerWidth / 15, 80);
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 2 + 0.5;
+                this.speedX = Math.random() * 1 - 0.5;
+                this.speedY = Math.random() * 1 - 0.5;
+                // Monochrome particles
+                this.color = Math.random() > 0.5 ? 'rgba(255, 255, 255, 0.3)' : 'rgba(150, 150, 150, 0.3)';
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                if (this.x > canvas.width || this.x < 0) this.speedX = -this.speedX;
+                if (this.y > canvas.height || this.y < 0) this.speedY = -this.speedY;
+            }
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function initParticles() {
+            particlesArray = [];
+            for (let i = 0; i < numberOfParticles; i++) {
+                particlesArray.push(new Particle());
+            }
+        }
+
+        function connectParticles() {
+            let opacityValue = 1;
+            for (let a = 0; a < particlesArray.length; a++) {
+                for (let b = a; b < particlesArray.length; b++) {
+                    let distance = ((particlesArray[a].x - particlesArray[b].x) * (particlesArray[a].x - particlesArray[b].x))
+                                 + ((particlesArray[a].y - particlesArray[b].y) * (particlesArray[a].y - particlesArray[b].y));
+                    
+                    if (distance < (canvas.width / 7) * (canvas.height / 7)) {
+                        opacityValue = 1 - (distance / 20000);
+                        ctx.strokeStyle = `rgba(255, 255, 255, ${opacityValue * 0.15})`;
+                        ctx.lineWidth = 1;
+                        ctx.beginPath();
+                        ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
+                        ctx.lineTo(particlesArray[b].x, particlesArray[b].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = 0; i < particlesArray.length; i++) {
+                particlesArray[i].update();
+                particlesArray[i].draw();
+            }
+            connectParticles();
+            requestAnimationFrame(animateParticles);
+        }
+
+        initParticles();
+        animateParticles();
+
+        window.addEventListener('resize', () => {
+            canvas.width = document.documentElement.clientWidth;
+            canvas.height = document.documentElement.clientHeight;
+            initParticles();
+        });
+
+        // --- 7. Sticky Navbar styling on scroll ---
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.style.padding = '15px 5%';
+                nav.style.background = 'rgba(0, 0, 0, 0.9)';
+            } else {
+                nav.style.padding = '20px 5%';
+                nav.style.background = 'rgba(0, 0, 0, 0.7)';
+            }
+        });
+
+        // --- 8. SPA Routing Logic ---
+        function handleRouting() {
+            let hash = window.location.hash || '#home';
+            
+            // Define separate page views
+            const distinctPages = ['#about-us', '#careers', '#privacy', '#terms'];
+            
+            // Determine which top-level page to show
+            let targetPage = '#page-home';
+            if (distinctPages.includes(hash)) {
+                targetPage = '#page-' + hash.substring(1);
+            }
+
+            // Hide all pages, remove active states
+            document.querySelectorAll('.page-view').forEach(page => {
+                page.style.display = 'none';
+                page.classList.remove('active');
+                // Reset reveal elements so they re-animate if we navigate back
+                page.querySelectorAll('.reveal').forEach(el => {
+                    el.classList.remove('active');
+                });
+            });
+
+            // Show active page
+            const activeEl = document.querySelector(targetPage);
+            if(activeEl) {
+                activeEl.style.display = 'block';
+                // Slight delay to allow CSS transitions to catch the display change
+                setTimeout(() => {
+                    activeEl.classList.add('active');
+                    // Re-trigger reveal animations AFTER the active class is added
+                    triggerReveals();
+                }, 50);
+            }
+
+            // Scroll behavior
+            if (distinctPages.includes(hash) || hash === '#home') {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            } else if (targetPage === '#page-home') {
+                // It's a section anchor inside home (like #features, #download)
+                setTimeout(() => {
+                    const section = document.querySelector(hash);
+                    if (section) section.scrollIntoView({ behavior: 'smooth' });
+                }, 50);
+            }
+        }
+
+        window.addEventListener('hashchange', handleRouting);
+        // Initialize route on load
+        handleRouting();
+
+    </script>
+</body>
+</html>
